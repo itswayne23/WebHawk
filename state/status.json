@@ -4,104 +4,104 @@
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 1040,
-      "last_checked": "2026-12-05 23:17:04 IST",
+      "response_ms": 1729,
+      "last_checked": "2026-12-06 02:07:15 IST",
       "incident_started": null
     },
     "https://rengonitv.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 2407,
-      "last_checked": "2026-12-05 23:17:07 IST",
+      "response_ms": 741,
+      "last_checked": "2026-12-06 02:07:16 IST",
       "incident_started": null
     },
     "https://amtelevision.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 533,
-      "last_checked": "2026-12-05 23:17:07 IST",
+      "response_ms": 572,
+      "last_checked": "2026-12-06 02:07:16 IST",
       "incident_started": null
     },
     "https://upstreammedia.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 537,
-      "last_checked": "2026-12-05 23:17:08 IST",
+      "response_ms": 564,
+      "last_checked": "2026-12-06 02:07:17 IST",
       "incident_started": null
     },
     "https://axom.co.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 1124,
-      "last_checked": "2026-12-05 23:17:09 IST",
+      "response_ms": 1226,
+      "last_checked": "2026-12-06 02:07:18 IST",
       "incident_started": null
     },
     "https://nenewstv.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 774,
-      "last_checked": "2026-12-05 23:17:10 IST",
+      "response_ms": 722,
+      "last_checked": "2026-12-06 02:07:19 IST",
       "incident_started": null
     },
     "https://dainikjanambhumi.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 397,
-      "last_checked": "2026-12-05 23:17:10 IST",
+      "response_ms": 401,
+      "last_checked": "2026-12-06 02:07:19 IST",
       "incident_started": null
     },
     "https://dainikjanambhumi.co.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 614,
-      "last_checked": "2026-12-05 23:17:11 IST",
+      "response_ms": 553,
+      "last_checked": "2026-12-06 02:07:20 IST",
       "incident_started": null
     },
     "https://alpiers.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 753,
-      "last_checked": "2026-12-05 23:17:11 IST",
+      "response_ms": 881,
+      "last_checked": "2026-12-06 02:07:21 IST",
       "incident_started": null
     },
     "https://upstreammedia.in/getradecom": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 803,
-      "last_checked": "2026-12-05 23:17:12 IST",
+      "response_ms": 846,
+      "last_checked": "2026-12-06 02:07:21 IST",
       "incident_started": null
     },
     "https://getradecom.com/reward": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 841,
-      "last_checked": "2026-12-05 23:17:13 IST",
+      "response_ms": 927,
+      "last_checked": "2026-12-06 02:07:22 IST",
       "incident_started": null
     },
     "https://getradecom.com/policy": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 835,
-      "last_checked": "2026-12-05 23:17:14 IST",
+      "response_ms": 860,
+      "last_checked": "2026-12-06 02:07:23 IST",
       "incident_started": null
     },
     "https://sngroupofcompanies.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 620,
-      "last_checked": "2026-12-05 23:17:15 IST",
+      "response_ms": 724,
+      "last_checked": "2026-12-06 02:07:24 IST",
       "incident_started": null
     }
   }
