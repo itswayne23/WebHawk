@@ -4,104 +4,104 @@
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 776,
-      "last_checked": "2026-12-14 14:42:42 IST",
+      "response_ms": 1005,
+      "last_checked": "2026-12-14 23:04:38 IST",
       "incident_started": null
     },
     "https://rengonitv.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 2669,
-      "last_checked": "2026-12-14 14:42:44 IST",
+      "response_ms": 3336,
+      "last_checked": "2026-12-14 23:04:41 IST",
       "incident_started": null
     },
     "https://amtelevision.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 542,
-      "last_checked": "2026-12-14 14:42:45 IST",
+      "response_ms": 462,
+      "last_checked": "2026-12-14 23:04:41 IST",
       "incident_started": null
     },
     "https://upstreammedia.in": {
-      "status": "ONLINE",
-      "failures": 0,
-      "http_status": 200,
-      "response_ms": 365,
-      "last_checked": "2026-12-14 14:42:45 IST",
+      "status": "CHECKING",
+      "failures": 1,
+      "http_status": null,
+      "response_ms": 111,
+      "last_checked": "2026-12-14 23:04:42 IST",
       "incident_started": null
     },
     "https://axom.co.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 954,
-      "last_checked": "2026-12-14 14:42:46 IST",
+      "response_ms": 1110,
+      "last_checked": "2026-12-14 23:04:43 IST",
       "incident_started": null
     },
     "https://nenewstv.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 497,
-      "last_checked": "2026-12-14 14:42:47 IST",
+      "response_ms": 560,
+      "last_checked": "2026-12-14 23:04:43 IST",
       "incident_started": null
     },
     "https://dainikjanambhumi.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 467,
-      "last_checked": "2026-12-14 14:42:47 IST",
+      "response_ms": 376,
+      "last_checked": "2026-12-14 23:04:44 IST",
       "incident_started": null
     },
     "https://dainikjanambhumi.co.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 590,
-      "last_checked": "2026-12-14 14:42:48 IST",
+      "response_ms": 400,
+      "last_checked": "2026-12-14 23:04:44 IST",
       "incident_started": null
     },
     "https://alpiers.com": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 593,
-      "last_checked": "2026-12-14 14:42:48 IST",
+      "response_ms": 684,
+      "last_checked": "2026-12-14 23:04:45 IST",
       "incident_started": null
     },
     "https://upstreammedia.in/getradecom": {
-      "status": "ONLINE",
-      "failures": 0,
-      "http_status": 200,
-      "response_ms": 536,
-      "last_checked": "2026-12-14 14:42:49 IST",
+      "status": "CHECKING",
+      "failures": 1,
+      "http_status": null,
+      "response_ms": 27,
+      "last_checked": "2026-12-14 23:04:45 IST",
       "incident_started": null
     },
     "https://getradecom.com/reward": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 712,
-      "last_checked": "2026-12-14 14:42:49 IST",
+      "response_ms": 750,
+      "last_checked": "2026-12-14 23:04:45 IST",
       "incident_started": null
     },
     "https://getradecom.com/policy": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 629,
-      "last_checked": "2026-12-14 14:42:50 IST",
+      "response_ms": 744,
+      "last_checked": "2026-12-14 23:04:46 IST",
       "incident_started": null
     },
     "https://sngroupofcompanies.in": {
       "status": "ONLINE",
       "failures": 0,
       "http_status": 200,
-      "response_ms": 455,
-      "last_checked": "2026-12-14 14:42:51 IST",
+      "response_ms": 547,
+      "last_checked": "2026-12-14 23:04:47 IST",
       "incident_started": null
     }
   }
